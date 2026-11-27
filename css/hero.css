@@ -1,0 +1,33 @@
+.hero {
+  background-color: #2e2f42;
+  padding: 188px 0;
+}
+.hero .hero-txt {
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 1.07143;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #fff;
+  max-width: 496px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+.hero .hero-btn {
+  background: #4d5ae5;
+  color: #fff;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  padding: 16px 32px;
+  margin: 0 auto;
+}
+.hero .hero-btn:hover,
+.hero .hero-btn:focus {
+  background-color: #404bbf;
+}
+.hero .container {
+  text-align: center;
+}
