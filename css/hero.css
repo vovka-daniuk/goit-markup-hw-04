@@ -1,6 +1,17 @@
 .hero {
-  background-color: #2e2f42;
   padding: 188px 0;
+  background-color: #2e2f42;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(46, 47, 66, 0.7) 0%,
+      rgba(46, 47, 66, 0.7) 100%
+    ),
+    url("/images/hero-bg.jpg");
+
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 .hero .hero-txt {
   font-weight: 700;
@@ -23,6 +34,7 @@
   border-radius: 4px;
   padding: 16px 32px;
   margin: 0 auto;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 .hero .hero-btn:hover,
 .hero .hero-btn:focus {
