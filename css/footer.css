@@ -2,6 +2,7 @@
   background: #2e2f42;
   padding: 100px 0;
 }
+
 .logo-end {
   text-decoration: none;
   text-transform: uppercase;
@@ -12,29 +13,30 @@
   letter-spacing: 0.03em;
   color: #f4f4fd;
 }
+
 .logo-end .logo-second {
   color: #4d5ae5;
 }
+
 .footer p {
   letter-spacing: 0.02em;
   color: #f4f4fd;
 }
+
 .footer .left {
   display: flex;
   align-items: flex-start;
-  justify-content: flex-start;
   flex-direction: column;
   gap: 16px;
   max-width: 264px;
 }
-.footer {
-  padding: 100px 0;
-}
+
 .footer .container {
   display: flex;
   align-items: flex-start;
   flex-direction: row;
 }
+
 .footer .footer-social {
   margin-left: 120px;
 }
@@ -51,7 +53,7 @@
 .footer .social-list {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 16px;
 }
 
 .footer .social-link {
@@ -69,4 +71,10 @@
 .footer .social-link:hover,
 .footer .social-link:focus {
   background-color: #31d0aa;
+}
+
+.footer .social-link svg {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
 }

@@ -7,11 +7,13 @@
       rgba(46, 47, 66, 0.7) 0%,
       rgba(46, 47, 66, 0.7) 100%
     ),
-    url("/images/hero-bg.jpg");
+    url("../images/hero-bg.jpg");
 
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
+  max-width: 1440px;
+  margin: 0 auto;
 }
 .hero .hero-txt {
   font-weight: 700;
@@ -34,6 +36,7 @@
   border-radius: 4px;
   padding: 16px 32px;
   margin: 0 auto;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
   transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 .hero .hero-btn:hover,
